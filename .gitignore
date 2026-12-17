@@ -1,7 +1,0 @@
-﻿*.class
-*.jar
-*.war
-.vscode/
-bin/
-target/
-build/
